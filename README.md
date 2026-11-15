@@ -267,6 +267,12 @@ The code of EAAI 2025 article "WFC-BSN:Wavelet Fusion-Based Conditional Blind-Sp
 
 **Description**: Official **CVPR 2026 PBVS Workshop** code for [Single View Seafloor Recovery from Imaging Sonar via Differentiable Rendering](https://arxiv.org/abs/2605.24195). It fits an explicit seafloor height field to one forward-looking sonar image through differentiable acoustic ray tracing, without training the reconstruction method. The paper conditions recovery on known seafloor tilt and identifies the single-view geometric ambiguity. The repository provides the PyTorch renderer, synthetic-data generation, ARIS examples, evaluation scripts, and a supervised BathCNN baseline. It links separate data/checkpoint archives whose contents were not verified; this is reconstruction code rather than an action-conditioned world model.
 
+### 9. Simulation and Synthetic Data Generation
+
+**1.[OceanSim](https://github.com/umfieldrobotics/OceanSim)**
+
+**Description**: The public implementation of the [IROS 2025 underwater perception simulator](https://arxiv.org/abs/2503.01074). This NVIDIA Isaac Sim extension provides GPU rendering for imaging sonar and underwater cameras, with examples and scripts for generating synthetic observations. The [release notes](https://github.com/umfieldrobotics/OceanSim/releases) identify an Isaac Sim 5.1-compatible version with synthetic-data generation scripts. OceanSim is a sensor simulation environment, not a learned action-conditioned world model or a field dataset.
+
 ## :hourglass_flowing_sand:Emerging Research and Release Tracking
 
 These entries have public papers or partial releases, but their complete datasets or model implementations were not verified as publicly downloadable on 2026-10-25. Release status is checked during weekly maintenance.
