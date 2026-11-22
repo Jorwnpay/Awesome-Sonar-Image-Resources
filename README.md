@@ -132,6 +132,10 @@ This repo gathers public datasets and code for sonar image perception, sonar-lan
 
 **Description**: A physics-simulated synthetic-aperture-sonar dataset with 1,000 georeferenced swaths, split 800/100/100 for training/validation/testing. Each 200 m by 80 m swath has 2.5 cm pixels, COCO footprint and shadow polygons, a terrain height map, boulder tables, and a scene description. The [author documentation](https://gergltd.com/aperturelab/dataset-v1-1.html) distinguishes four target classes from 23 used clutter classes and describes acquisition variation. This is simulation data, with no field measurements, optical pairs, or language labels. Its custom [ALSD-1.0 license](https://huggingface.co/datasets/idg101/Aperture_Lab_Synthetic_Aperture_Sonar_v1_1/blob/main/LICENSE.md) includes named-party exclusions and redistribution conditions.
 
+**3.[SonarCloud](https://zenodo.org/records/16645568)**
+
+**Description**: A Stonefish-generated forward-looking sonar and depth-image dataset covering 19 object types, with ground-truth object point clouds for underwater perception and 3D reconstruction. The [OCEANS 2025 paper](https://www.dfki.de/fileadmin/user_upload/import/16629_Oceans_2025_SonarCloud.pdf) reports approximately 500,000 images across the sonar and depth modalities combined. Simulated sonar parameters follow the Oculus M1200d, with observations collected along changing viewpoints. Zenodo provides a 44.3 GB archive under CC BY 4.0. This release is a synthetic corpus; the paper separately evaluates transfer to real sonar observations.
+
 ### 8. Others
 
 **1.[OpenSonarDatasets](https://github.com/remaro-network/OpenSonarDatasets)**
