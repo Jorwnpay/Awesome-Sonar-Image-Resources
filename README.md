@@ -68,6 +68,10 @@ This repo gathers public datasets and code for sonar image perception, sonar-lan
 
 **Description**: A mechanically scanning imaging sonar dataset collected in confined underwater environments, with raw ping records from seven positions, rendered angle-range and polar images, and paired segmentation labels. The repository directly hosts data and segmentation ZIP archives, experimental setup documentation, and MATLAB rendering utilities. This is acquired sonar data and its image representations, rather than a simulated image corpus.
 
+**6.[USMT: Underwater Sonar Moving Target Dataset](https://ets-data.sciopen.com/ETSD.2026.9190036)**
+
+**Description**: Real forward-looking sonar recordings for moving-AUV segmentation, comprising 21 temporally ordered sequences and 7,136 rectangular B-scan frames captured by a fixed sonar in a controlled lake environment. The official ETS-Data release lists a USMT ZIP archive and sequence archives under CC BY 4.0. Each image has a LabelMe pixel annotation and a TXT acquisition-metadata file; annotations were produced with X-AnyLabeling and SAM 2, then manually reviewed and refined. The [Journal of Intelligent and Connected Vehicles 2026 paper](https://www.sciopen.com/article/10.26599/JICV.2026.9210108) studies multi-frame segmentation of a single AUV.
+
 ### 4. Sonar-Language Alignment and VLMs
 
 **1.[OceanInstruction: Sonar-Open](https://huggingface.co/datasets/zjunlp/OceanInstruction/tree/main/Sonar-Open)**
@@ -210,6 +214,10 @@ The code of EAAI 2025 article "WFC-BSN:Wavelet Fusion-Based Conditional Blind-Sp
 **2.[ai4shipwrecks-scripts](https://github.com/umfieldrobotics/ai4shipwrecks-scripts)**
 
 **Description**: Official helper scripts for the AI4Shipwrecks segmentation dataset. They provide a PyTorch dataset loader and generate overlapping square crops from full-sized sonar images and their corresponding segmentation masks.
+
+**3.[Joint Segmentation of Heterogeneous Side-Scan Sonar Datasets](https://github.com/m2325/Joint-Segmentation-of-Heterogeneous-Side-Scan-Sonar-Datasets)**
+
+**Description**: Official source code for the [JMSE 2026 study](https://www.mdpi.com/2077-1312/14/21/2022) of dataset-aware masked supervision across AI4Shipwrecks, SubPipe, and MCM in a shared four-class label space. The release includes multi-dataset loaders, soft/hard masking losses, joint-training entry points, physical preprocessing, five-channel input construction, configurations, and group-level split files. It supports comparing masked and ordinary cross-entropy across segmentation architectures. The source datasets are linked separately and are not redistributed; a pretrained checkpoint release was not verified. Training and evaluation use sonar images.
 
 ### 5. Multimodal Perception and Data Processing
 
