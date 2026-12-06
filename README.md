@@ -287,7 +287,7 @@ The code of EAAI 2025 article "WFC-BSN:Wavelet Fusion-Based Conditional Blind-Sp
 
 ## :hourglass_flowing_sand:Emerging Research and Release Tracking
 
-These entries have public papers or partial releases, but their complete datasets or model implementations were not verified as publicly downloadable on 2026-10-25. Release status is checked during weekly maintenance.
+These entries have public papers or partial releases, but their complete datasets or model implementations were not verified as publicly downloadable on 2026-12-06. Release status is checked during weekly maintenance.
 
 ### 1. Sonar-Language Datasets and VLMs
 
@@ -298,6 +298,10 @@ These entries have public papers or partial releases, but their complete dataset
 **2.[SonarLLM / SonarBench](https://arxiv.org/abs/2608.24325)**
 
 **Description**: A 2026 preprint on a native sonar-optical multimodal large language model and a paired benchmark for recognition, counting, visual question answering, and captioning. It studies sonar-only, optical-only, and fused inputs under controlled optical degradation. The paper is public; an official code, weights, or benchmark download was not verified as of the date above.
+
+**3.[Deep Learning Transfer and Multimodal Evidence for Sonar UXO Classification](https://arxiv.org/abs/2612.02203)**
+
+**Description**: A December 2026 preprint evaluating frozen CLIP features, sonar image-text similarity, multiple recorded views, and VLM-derived observation scores for unexploded-ordnance versus clutter classification. It uses acquired sonar chips: 1,001 development chips from 138 groups and 316 field chips from 41 typed Sequim Bay contacts. Numerical descriptors are computed from the sonar images, rather than supplied by a second sensor. The [paper's availability statement](https://arxiv.org/pdf/2612.02203) says public redistribution rights for the survey records are not established; figure data and document-generation scripts do not constitute a released perception implementation or full prediction archive. Track survey access and analysis-code release separately.
 
 ### 2. Sonar-Optical Datasets
 
