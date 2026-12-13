@@ -120,6 +120,10 @@ This repo gathers public datasets and code for sonar image perception, sonar-lan
 
 **Description**: Real acoustic, optical, and laser sensor acquisition in controlled experimental tank scenes, using an Oculus imaging sonar, a camera, and a laser scanner. The [Scientific Data 2026 paper](https://doi.org/10.1038/s41597-026-07116-3) reports 7,200 RGB images, 2,400 acoustic images, 24 point-cloud sets, and 24 acoustic videos. It documents factory calibration, synchronized image/point-cloud acquisition, and cross-modal transforms; a one-to-one RGB-sonar frame-pair manifest was not verified. The CC BY 4.0 release lists separate acoustic and optical archives for two scenes and a tools archive. Counts refer to modality-specific records rather than paired frames.
 
+**11.[RGBS50](https://github.com/LiYunfengLYF/RGBS50)**
+
+**Description**: Real pool recordings for single-object RGB-sonar tracking, acquired with an HD Zoom SeaCam and Oculus MD-Series imaging sonar. The [2024 paper](https://arxiv.org/abs/2406.07189) reports 50 sequences, 43,702 paired time steps, and 87,404 modality-specific bounding-box annotation records across seven target categories. Both sensors operate at 10 fps; images are temporally aligned but spatially unregistered, with no hardware synchronization established. Boxes are manually annotated and reviewed; absent targets receive zero-valued box records. The author repository supplies a Baidu Netdisk download (code `orrx`) and a separate correction for connected_polyhedron5. Archive contents were not independently inspected.
+
 ### 6. Embodied Agent Benchmarks
 
 **1.[OceanGym Benchmark Data](https://huggingface.co/datasets/zjunlp/OceanGym)**
@@ -244,6 +248,10 @@ The code of EAAI 2025 article "WFC-BSN:Wavelet Fusion-Based Conditional Blind-Sp
 **6.[SOVIS Data Utilities](https://github.com/weitung/sovis-dataset)**
 
 **Description**: Public data-access and visualization helpers for SOVIS, with sensor calibration and per-dive synchronization metadata. The MIT-licensed code decodes raw Oculus messages, renders sonar fans, converts polar observations to a fixed metric grid, batches variable sonar settings, and displays camera-sonar samples. The repository supplies utilities and calibration rather than pretrained SOVISFishNet weights; the paired images and raw pings are hosted separately on Hugging Face.
+
+**7.[SCANet](https://github.com/LiYunfengLYF/SCANet)**
+
+**Description**: Official MIT-licensed RGB-sonar single-object tracker for RGBS50, using spatial cross-attention to fuse unregistered optical and imaging-sonar observations. The repository contains model implementations, training/evaluation scripts, and configurations. Its SRST training method creates synthetic RGB-sonar-like pairs from RGB tracking data using grayscale saliency images, with additional SAR training data. These differ from the real RGBS50 benchmark. The authors link a [checkpoint/results archive](https://drive.google.com/file/d/1XrSpF6plvnasbamIPTNtDc_qBN4xo9Ny/view), whose contents were not independently inspected.
 
 ### 6. Vision-Language Models and Embodied Agents
 
