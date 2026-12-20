@@ -46,6 +46,10 @@ This repo gathers public datasets and code for sonar image perception, sonar-lan
 
 **Description**: A side-scan sonar dataset for underwater wall detection, collected by an autonomous underwater vehicle carrying a Klein 3500 sonar. It provides 216 original images, 864 images after augmentation, COCO annotations, and 6243 annotated video frames. The release also includes SWDD-Validation and SWDD-Adversarial for robustness studies.
 
+**6.[AquaScan-1K](https://zenodo.org/records/18771165)**
+
+**Description**: Real side-scan sonar images of human surrogates acquired under controlled conditions at different lake depths, lakebed types, viewing angles, and frequencies from 455 to 1075 kHz. The February 2026 release reports 1,033 images, with expert human-class bounding boxes supplied by Red Cross personnel in YOLO format. Zenodo provides an open 2.7 GB ZIP archive under the MIT license. These are acquired sonar observations of surrogates, rather than generated images or recordings of drowning people.
+
 ### 3. Segmentation
 
 **1.[Forward-looking-Sonar-Segmentation-Dataset](https://github.com/XingYZhu/Forward-looking-Sonar-Segmentation-Dataset)**
@@ -71,6 +75,10 @@ This repo gathers public datasets and code for sonar image perception, sonar-lan
 **6.[USMT: Underwater Sonar Moving Target Dataset](https://ets-data.sciopen.com/ETSD.2026.9190036)**
 
 **Description**: Real forward-looking sonar recordings for moving-AUV segmentation, comprising 21 temporally ordered sequences and 7,136 rectangular B-scan frames captured by a fixed sonar in a controlled lake environment. The official ETS-Data release lists a USMT ZIP archive and sequence archives under CC BY 4.0. Each image has a LabelMe pixel annotation and a TXT acquisition-metadata file; annotations were produced with X-AnyLabeling and SAM 2, then manually reviewed and refined. The [Journal of Intelligent and Connected Vehicles 2026 paper](https://www.sciopen.com/article/10.26599/JICV.2026.9210108) studies multi-frame segmentation of a single AUV.
+
+**7.[SeafloorAI Geological Segmentation Data](https://huggingface.co/datasets/deeprealaiml/SeafloorAI)**
+
+**Description**: Partial, gated release of real survey-derived sonar backscatter and bathymetry patches with geological segmentation labels. The [author project page](https://deep-real.github.io/seafloorai.html) links this hosting; its card reports 353K input patches from seven regions and 827K masks, totaling 178 GB. Listed files include regional input/label archives and task splits; archive contents were not independently inspected. Access requires approval and agreement to non-commercial CC BY-NC-SA 4.0 terms, despite a different license badge. The language extension SeafloorGenAI remains on the release checklist; this is not a verified image-text corpus.
 
 ### 4. Sonar-Language Alignment and VLMs
 
@@ -235,7 +243,7 @@ The code of EAAI 2025 article "WFC-BSN:Wavelet Fusion-Based Conditional Blind-Sp
 
 **3.[SeafloorAI Data Processing](https://github.com/deep-real/SeafloorAI)**
 
-**Description**: Public preprocessing code accompanying **NeurIPS 2024 Datasets and Benchmarks** SeafloorAI and its sonar-language extension SeafloorGenAI. It reprojects, resamples, merges, and patchifies sonar backscatter and bathymetry surveys, with slope and rugosity utilities. The currently verified release is preprocessing code; the full image-text dataset and VLM training implementation are not provided by this repository.
+**Description**: Public preprocessing code accompanying **NeurIPS 2024 Datasets and Benchmarks** SeafloorAI and its sonar-language extension SeafloorGenAI. It reprojects, resamples, merges, and patchifies sonar backscatter and bathymetry surveys, with slope and rugosity utilities. The GitHub repository provides preprocessing rather than VLM training. Gated geological data are now hosted separately (see Datasets); the SeafloorGenAI image-text extension remains pending.
 
 **4.[hodor-python](https://github.com/gboeer/hodor_python)**
 
@@ -295,13 +303,13 @@ The code of EAAI 2025 article "WFC-BSN:Wavelet Fusion-Based Conditional Blind-Sp
 
 ## :hourglass_flowing_sand:Emerging Research and Release Tracking
 
-These entries have public papers or partial releases, but their complete datasets or model implementations were not verified as publicly downloadable on 2026-12-06. Release status is checked during weekly maintenance.
+These entries have public papers or partial releases, but their complete datasets or model implementations were not verified as publicly downloadable on 2026-12-20. Release status is checked during weekly maintenance.
 
 ### 1. Sonar-Language Datasets and VLMs
 
 **1.[SeafloorGenAI / SeafloorAI](https://arxiv.org/abs/2411.00172)**
 
-**Description**: A sonar-language seafloor mapping resource reporting 696K sonar images, 696K descriptions, and approximately 7M question-answer pairs. Language annotations are generated with GPT-4 using marine-scientist examples and geological attributes. The official repository currently states that hosting its 400GB dataset is pending and provides preprocessing code instead; a complete image-text download was not verified. See the released preprocessing resource under Codes.
+**Description**: A sonar-language seafloor mapping resource reporting 696K sonar images, 696K descriptions, and approximately 7M question-answer pairs. Language annotations are generated with GPT-4 using marine-scientist examples and geological attributes. The [current data card](https://huggingface.co/datasets/deeprealaiml/SeafloorAI) provides a gated geological-data release but still lists SeafloorGenAI as forthcoming; descriptions and QA downloads were not verified. See Datasets for the released segmentation subset and Codes for preprocessing. The older GitHub hosting-pending note does not describe the current geological-data availability.
 
 **2.[SonarLLM / SonarBench](https://arxiv.org/abs/2608.24325)**
 
