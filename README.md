@@ -132,6 +132,10 @@ This repo gathers public datasets and code for sonar image perception, sonar-lan
 
 **Description**: Real pool recordings for single-object RGB-sonar tracking, acquired with an HD Zoom SeaCam and Oculus MD-Series imaging sonar. The [2024 paper](https://arxiv.org/abs/2406.07189) reports 50 sequences, 43,702 paired time steps, and 87,404 modality-specific bounding-box annotation records across seven target categories. Both sensors operate at 10 fps; images are temporally aligned but spatially unregistered, with no hardware synchronization established. Boxes are manually annotated and reviewed; absent targets receive zero-valued box records. The author repository supplies a Baidu Netdisk download (code `orrx`) and a separate correction for connected_polyhedron5. Archive contents were not independently inspected.
 
+**12.[RGBS2K](https://zenodo.org/records/19114162)**
+
+**Description**: Real pool recordings for RGB-sonar semantic segmentation, using a Sony IMX323 camera and BlueView M900-2250 imaging sonar. The [Scientific Data 2026 article in press](https://www.nature.com/articles/s41597-026-08847-z) reports 1,971 pairs across ten object classes plus background, with separately annotated pixel masks for both modalities. Manual nearest-timestamp pairing retains pairs less than 30 ms apart; observations remain spatially unregistered. Zenodo provides a 10.4 GB image archive and train/test manifests under CC BY 4.0. The paper uses a random 4:1 split and describes mask-visualization helpers; archive contents were not independently inspected.
+
 ### 6. Embodied Agent Benchmarks
 
 **1.[OceanGym Benchmark Data](https://huggingface.co/datasets/zjunlp/OceanGym)**
@@ -152,7 +156,13 @@ This repo gathers public datasets and code for sonar image perception, sonar-lan
 
 **Description**: A Stonefish-generated forward-looking sonar and depth-image dataset covering 19 object types, with ground-truth object point clouds for underwater perception and 3D reconstruction. The [OCEANS 2025 paper](https://www.dfki.de/fileadmin/user_upload/import/16629_Oceans_2025_SonarCloud.pdf) reports approximately 500,000 images across the sonar and depth modalities combined. Simulated sonar parameters follow the Oculus M1200d, with observations collected along changing viewpoints. Zenodo provides a 44.3 GB archive under CC BY 4.0. This release is a synthetic corpus; the paper separately evaluates transfer to real sonar observations.
 
-### 8. Others
+### 8. Counting and Tracking
+
+**1.[LADS](https://data.caltech.edu/records/6882v-g5r61)**
+
+**Description**: Real 2021 Kenai River recordings from five ARIS imaging sonars for salmon-crossing counts. The [2026 preprint](https://arxiv.org/abs/2612.31672) reports 3,622 annotated hours and about 440K fish crossings; the release lists 22,534 clips, including unassigned clips. Labels include fisheries-agency point marks, additional full-clip clicks, and inverse-sampled counts where review stops after the first F fish. Caltech DATA lists rendered videos, foreground-probability videos, space-time images, annotations, and splits under CC BY 4.0. Its download record explicitly excludes original ARIS recordings, which are planned separately; it does not supply dense bounding boxes for every fish.
+
+### 9. Others
 
 **1.[OpenSonarDatasets](https://github.com/remaro-network/OpenSonarDatasets)**
 
@@ -300,6 +310,12 @@ The code of EAAI 2025 article "WFC-BSN:Wavelet Fusion-Based Conditional Blind-Sp
 **1.[OceanSim](https://github.com/umfieldrobotics/OceanSim)**
 
 **Description**: The public implementation of the [IROS 2025 underwater perception simulator](https://arxiv.org/abs/2503.01074). This NVIDIA Isaac Sim extension provides GPU rendering for imaging sonar and underwater cameras, with examples and scripts for generating synthetic observations. The [release notes](https://github.com/umfieldrobotics/OceanSim/releases) identify an Isaac Sim 5.1-compatible version with synthetic-data generation scripts. OceanSim is a sensor simulation environment, not a learned action-conditioned world model or a field dataset.
+
+### 10. Counting and Tracking
+
+**1.[LADS / CrossCount](https://github.com/suzanne-stathatos/LADS)**
+
+**Description**: Official MIT-licensed implementation accompanying LADS, with the CrossCount density counter, training and evaluation scripts, TailFill inverse-sampled label/split builders, space-time image preprocessing, and baseline launchers including a Qwen-VL counter. The repository includes result tables and prediction summaries; model checkpoints were not verified as released. Data are hosted separately on Caltech DATA. Some experiments require external baseline repositories and local or Slurm configuration; the code was inspected without executing the research pipeline.
 
 ## :hourglass_flowing_sand:Emerging Research and Release Tracking
 
